@@ -1,0 +1,18 @@
+Account nummber: 12345
+Rs200 has been deposited to your account with account number: 12345
+Rs 100has been withdrawn from your account with account number: 12345
+Your Balance is Rs. 600
+----------------------------------------------------------------------------------
+Account number: 123456
+Rs 1234 has been deposited to your account with account number: 123456
+Rs 12 has been withdrawn from your account with account number: 123456
+Your Balance is Rs. 1322
+----------------------------------------------------------------------------------
+Account number: 00001
+Rs 10000 has been withdrawn from your account with account number: 00001
+Your Balance is Rs. 4.99e+06
+----------------------------------------------------------------------------------
+Account number: 123456
+Your Balance is Rs. 500
+----------------------------------------------------------------------------------
+Rs 6000 has been withdrawn from your account with account number: 123456
